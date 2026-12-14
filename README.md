@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm K Jyoshna 👋
 
-<!--
-**Jyoshna662/Jyoshna662** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### QA Automation Engineer | Python | Selenium | Playwright
 
-Here are some ideas to get you started:
+I'm a QA Test Engineer with 3+ years of experience in Manual Testing and Automation Testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Automation:** Selenium WebDriver, Playwright, PyTest
+- **BDD:** Behave, Gherkin
+- **API Testing:** Postman, Python Requests, REST API
+- **Database:** MySQL, SQL, Oracle
+- **Testing:** Functional, Regression, Smoke, Sanity, GUI, UAT
+- **CI/CD:** Jenkins, GitHub Actions
+- **Tools:** JIRA, Git, GitHub, Allure Reports
+
+### 📂 My QA Automation Projects
+
+1. Python Selenium Automation Framework
+2. Playwright Automation Framework with Python
+3. API Automation Framework using PyTest and Requests
+4. BDD Automation using Behave and Gherkin
+5. SQL Database Testing
+6. Manual Testing Test Cases and Bug Reports
+
+### 📫 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL
+- Email: kjyoshna0708@gmail.com
+
+I'm passionate about software quality, test automation, and continuous learning.
